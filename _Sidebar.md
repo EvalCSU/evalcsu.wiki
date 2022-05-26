@@ -7,7 +7,7 @@
 ## 贡献
 
 - [贡献指南](https://github.com/Jacob953/evalcsu/blob/master/docs/global/zh-simplify/contribution.md)
-- [Evaluators](docs/global/evaluator.md)
+- [Evaluators](https://github.com/Jacob953/evalcsu/blob/master/docs/global/evaluator.md)
 
 ## License
 
