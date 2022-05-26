@@ -12,5 +12,4 @@
 ## License
 
 - [Apache 2 Lisence](https://github.com/Jacob953/evalcsu/blob/main/LICENSE-AP)
-
 - [CC BY-SA 4.0](https://github.com/Jacob953/evalcsu/blob/main/LICENSE-CC)
