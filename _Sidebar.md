@@ -1,13 +1,16 @@
-- [EvalCSU](#evalcsu)
-  - [1 项目简介](#1-项目简介)
-    - [1.1 平台背景](#11-平台背景)
-    - [1.2 平台目的](#12-平台目的)
-  - [2 项目目录](#2-项目目录)
-    - [2.1 通用经验分享](#21-通用经验分享)
-    - [2.2 专业评教及笔记](#22-专业评教及笔记)
-    - [2.3 专业课程设计](#23-专业课程设计)
-  - [3 贡献](#3-贡献)
-    - [3.1 贡献准则](#31-贡献准则)
-    - [3.2 贡献者](#32-贡献者)
-  - [4 项目说明](#4-项目说明)
-    - [4.1 行为准则](#41-行为准则)
+## 导航
+
+- EvalCSU 主页：[EvalCSU](https://jacob953.github.io/evalcsu/)
+- EvalCSU 维基：[EvalCSU-Wiki](https://github.com/Jacob953/evalcsu/wiki)
+- EvalCSU 专业课程设计：[EvalCSU-Org](https://github.com/EvalCSU)
+
+## 贡献
+
+- [贡献指南](https://github.com/Jacob953/evalcsu/blob/master/docs/global/zh-simplify/contribution.md)
+- [Evaluators](docs/global/evaluator.md)
+
+## License
+
+- [Apache 2 Lisence](https://github.com/Jacob953/evalcsu/blob/main/LICENSE-AP)
+
+- [CC BY-SA 4.0](https://github.com/Jacob953/evalcsu/blob/main/LICENSE-CC)
